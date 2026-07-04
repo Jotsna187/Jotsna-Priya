@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jotsna Priya Galinki - Resume</title>
+<style>
+  :root{
+    --ink:#111827;
+    --muted:#4b5563;
+    --line:#111827;
+    --accent:#111827;
+    --paper:#ffffff;
+  }
+
+  *{ box-sizing:border-box; margin:0; padding:0; }
+
+  body{
+    font-family:'Segoe UI', Arial, Helvetica, sans-serif;
+    background:#e9ebec;
+    color:var(--ink);
+    display:flex;
+    justify-content:center;
+    padding:24px 12px;
+    line-height:1.55;
+  }
+
+  .page{
+    width:100%;
+    max-width:900px;
+    background:var(--paper);
+    box-shadow:0 4px 24px rgba(0,0,0,0.08);
+    padding:44px 48px;
+  }
+
+  .header{
+    margin-bottom:30px;
+  }
+
+  .header-info{
+    width:100%;
+  }
+
+  .name{
+    font-size:32px;
+    font-weight:700;
+    color:var(--ink);
+    letter-spacing:0.01em;
+    margin-bottom:16px;
+  }
+
+  .contact-grid{
+    display:flex;
+    flex-direction:column;
+    gap:9px;
+  }
+
+  .contact-item{
+    display:flex;
+    gap:10px;
+    align-items:flex-start;
+    font-size:13.5px;
+    color:#1f2937;
+  }
+
+  .contact-item .ic{
+    flex:0 0 16px;
+    font-size:14px;
+  }
+
+  .contact-row{
+    display:flex;
+    gap:24px;
+    flex-wrap:wrap;
+  }
+
+  .section{
+    margin-bottom:24px;
+  }
+
+  .section-title{
+    font-size:16px;
+    font-weight:700;
+    letter-spacing:0.04em;
+    text-transform:uppercase;
+    color:var(--ink);
+    padding-bottom:8px;
+    margin-bottom:14px;
+    border-bottom:2px solid var(--ink);
+  }
+
+  .summary-text{
+    font-size:14px;
+    color:#1f2937;
+    line-height:1.7;
+  }
+
+  .edu-item{
+    margin-bottom:16px;
+  }
+
+  .edu-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    flex-wrap:wrap;
+    gap:6px;
+  }
+
+  .edu-degree{
+    font-size:14.5px;
+    font-weight:700;
+    color:var(--ink);
+  }
+
+  .edu-date{
+    font-size:13px;
+    color:#374151;
+    white-space:nowrap;
+  }
+
+  .edu-school{
+    font-size:13.5px;
+    font-style:italic;
+    color:#374151;
+    margin-top:2px;
+  }
+
+  .edu-meta{
+    font-size:13px;
+    color:#4b5563;
+    margin-top:3px;
+  }
+
+  .divider{
+    border:none;
+    border-top:1px solid #d1d5db;
+    margin-top:14px;
+  }
+
+  .skill-line{
+    font-size:14px;
+    color:#1f2937;
+    margin-bottom:8px;
+  }
+  .skill-line strong{
+    color:var(--ink);
+  }
+
+  ul.bullets{
+    padding-left:18px;
+  }
+  ul.bullets li{
+    font-size:13.5px;
+    color:#1f2937;
+    margin-bottom:6px;
+  }
+
+  @media (max-width:600px){
+    .page{ padding:28px 22px; }
+    .edu-head{ flex-direction:column; align-items:flex-start; }
+  }
+
+  @media print{
+    body{ background:var(--paper); padding:0; }
+    .page{ box-shadow:none; max-width:100%; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="header">
+    <div class="header-info">
+      <div class="name">Jotsna priya Galinki</div>
+
+      <div class="contact-grid">
+        <div class="contact-item"><span class="ic">&#128222;</span><span>7989944717</span></div>
+        <div class="contact-item"><span class="ic">&#9993;</span><span>Jotsna.galinki@gmail.com</span></div>
+        <div class="contact-item"><span class="ic">&#128205;</span><span>Nadupallikota, Peravali Mandal, East Godavari district - 534329</span></div>
+        <div class="contact-row">
+          <div class="contact-item"><span class="ic">in</span><span>priya galinki</span></div>
+          <div class="contact-item"><span class="ic">&#128187;</span><span>@Jotsna187</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-title">Career Objective</div>
+    <p class="summary-text">
+      I am a dedicated and enthusiastic Computer Science and Artificial Intelligence student with a strong desire to
+      learn and grow. I am a hardworking person who believes in consistency, discipline, and giving my best in
+      everything I do. I enjoy solving problems, exploring new technologies, and working on ideas that create
+      impact. I am always ready to take on challenges and continuously improve my skills to achieve my goals.
+    </p>
+  </section>
+
+  <section class="section">
+    <div class="section-title">Education</div>
+
+    <div class="edu-item">
+      <div class="edu-head">
+        <div class="edu-degree">B.Tech &ndash; Computer Science and Artificial Intelligence</div>
+        <div class="edu-date">2024 &ndash; Present</div>
+      </div>
+      <div class="edu-school">Sasi Institute of Technology &amp; Engineering, Tadepalligudem</div>
+      <div class="edu-meta">2024 &ndash; Present &nbsp;|&nbsp; Pursuing 3rd Year &nbsp;|&nbsp; CGPA: 8.0 (Till 2nd Year)</div>
+      <hr class="divider">
+    </div>
+
+    <div class="edu-item">
+      <div class="edu-head">
+        <div class="edu-degree">Intermediate (MPC)</div>
+        <div class="edu-date">2022 &ndash; 2024</div>
+      </div>
+      <div class="edu-school">Smt. Annapurna Junior College, Velivennu</div>
+      <div class="edu-meta">2022 &ndash; 2024 &nbsp;|&nbsp; Percentage: 81.3%</div>
+      <hr class="divider">
+    </div>
+
+    <div class="edu-item">
+      <div class="edu-head">
+        <div class="edu-degree">Secondary High School</div>
+        <div class="edu-date">2021 &ndash; 2022</div>
+      </div>
+      <div class="edu-school">St. Pauls School, Undrajavaram</div>
+      <div class="edu-meta">2021 &ndash; 2022 &nbsp;|&nbsp; Percentage: 76%</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-title">Skills</div>
+    <div class="skill-line"><strong>Programming Languages:</strong> C (Basic), Java, Python</div>
+    <div class="skill-line"><strong>Data Structures:</strong> Knowledge of Data Structures using C</div>
+    <div class="skill-line"><strong>Soft Skills:</strong> Problem Solving, Logical Thinking, Time Management, Communication, Teamwork</div>
+  </section>
+
+  <section class="section">
+    <div class="section-title">Achievements</div>
+    <ul class="bullets">
+      <li>Successfully completed Python Programming certificate from CodeChef.</li>
+      <li>Global Rank: 88504 on CodeChef.</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <div class="section-title">Certificates</div>
+    <ul class="bullets">
+      <li>NPTEL Certification - "Introduction to Internet of Things (IoT)" with Elite Grade</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <div class="section-title">Languages Known</div>
+    <ul class="bullets">
+      <li>English</li>
+      <li>Telugu</li>
+    </ul>
+  </section>
+
+</div>
+
+</body>
+</html>
